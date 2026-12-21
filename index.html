@@ -66,6 +66,44 @@
       font-size: 14px;
       color: #cbd5e1;
     }
+    .contact {
+      margin-top: 22px;
+    }
+    .contact-title {
+      font-size: 16px;
+      color: #f8fafc;
+      margin-bottom: 12px;
+    }
+    .links {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 10px;
+      margin-bottom: 22px;
+    }
+    .link-btn {
+      display: inline-flex;
+      align-items: center;
+      gap: 8px;
+      text-decoration: none;
+      color: #e2e8f0;
+      background: #0b1120;
+      border: 1px solid #1e293b;
+      padding: 9px 14px;
+      border-radius: 9px;
+      font-size: 14px;
+      transition: border-color 0.2s, color 0.2s, transform 0.2s;
+    }
+    .link-btn:hover {
+      color: #38bdf8;
+      border-color: #38bdf8;
+      transform: translateY(-1px);
+    }
+    .link-btn svg {
+      width: 17px;
+      height: 17px;
+      flex-shrink: 0;
+      fill: currentColor;
+    }
     .footer {
       border-top: 1px solid #1f2937;
       padding-top: 16px;
@@ -92,6 +130,46 @@
       <div class="card">
         <h2>Cybersecurity</h2>
         <p>Hardening, access control, risk awareness, and defending endpoints and networks.</p>
+      </div>
+    </section>
+
+    <section class="contact">
+      <h2 class="contact-title">Connect With Me</h2>
+      <div class="links">
+        <a class="link-btn" href="https://github.com/ahmad20062112-hub" target="_blank" rel="noopener noreferrer" aria-label="GitHub">
+          <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 .5a12 12 0 0 0-3.79 23.4c.6.1.82-.26.82-.58v-2.17c-3.34.73-4.04-1.42-4.04-1.42-.55-1.39-1.33-1.76-1.33-1.76-1.09-.74.08-.73.08-.73 1.2.09 1.84 1.24 1.84 1.24 1.07 1.83 2.8 1.3 3.49 1 .1-.78.42-1.3.76-1.6-2.66-.3-5.47-1.33-5.47-5.93 0-1.31.47-2.38 1.24-3.22-.12-.3-.54-1.52.12-3.18 0 0 1-.32 3.3 1.23a11.5 11.5 0 0 1 6 0c2.29-1.55 3.29-1.23 3.29-1.23.66 1.66.24 2.88.12 3.18.77.84 1.24 1.91 1.24 3.22 0 4.61-2.81 5.63-5.48 5.92.43.37.81 1.1.81 2.22v3.29c0 .32.22.69.83.57A12 12 0 0 0 12 .5Z"/></svg>
+          <span>GitHub</span>
+        </a>
+
+        <a class="link-btn" href="https://www.instagram.com/axsinr?fqnt=MW5xOXNxMHJueTN6eA%3D%3D&utm_source=qr" target="_blank" rel="noopener noreferrer" aria-label="Instagram">
+          <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M7.8 2h8.4A5.8 5.8 0 0 1 22 7.8v8.4a5.8 5.8 0 0 1-5.8 5.8H7.8A5.8 5.8 0 0 1 2 16.2V7.8A5.8 5.8 0 0 1 7.8 2Zm0 2A3.8 3.8 0 0 0 4 7.8v8.4A3.8 3.8 0 0 0 7.8 20h8.4a3.8 3.8 0 0 0 3.8-3.8V7.8A3.8 3.8 0 0 0 16.2 4H7.8Zm9.65 1.5a1.25 1.25 0 1 1 0 2.5 1.25 1.25 0 0 1 0-2.5ZM12 7a5 5 0 1 1 0 10 5 5 0 0 1 0-10Zm0 2a3 3 0 1 0 0 6 3 3 0 0 0 0-6Z"/></svg>
+          <span>Instagram</span>
+        </a>
+
+        <a class="link-btn" href="https://wa.me/249129953845?s=p" target="_blank" rel="noopener noreferrer" aria-label="WhatsApp">
+          <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M20.52 3.48A11.82 11.82 0 0 0 12.04 0C5.45 0 .1 5.35.1 11.94c0 2.1.55 4.15 1.6 5.96L0 24l6.28-1.65a11.9 11.9 0 0 0 5.75 1.46h.01c6.59 0 11.94-5.35 11.94-11.94 0-3.19-1.24-6.19-3.46-8.39ZM12.04 21.8h-.01a9.86 9.86 0 0 1-5.03-1.38l-.36-.21-3.73.98 1-3.64-.24-.37a9.84 9.84 0 0 1-1.51-5.23c0-5.44 4.43-9.87 9.88-9.87 2.64 0 5.12 1.03 6.98 2.89a9.81 9.81 0 0 1 2.89 6.99c0 5.44-4.43 9.87-9.87 9.87Zm5.41-7.4c-.3-.15-1.76-.87-2.03-.97-.27-.1-.47-.15-.67.15-.2.3-.77.97-.94 1.17-.17.2-.35.22-.65.07-.3-.15-1.26-.46-2.4-1.48-.89-.79-1.49-1.77-1.66-2.07-.17-.3-.02-.46.13-.61.13-.13.3-.35.45-.52.15-.17.2-.3.3-.5.1-.2.05-.37-.02-.52-.07-.15-.67-1.61-.92-2.21-.24-.58-.49-.5-.67-.51h-.57c-.2 0-.52.07-.8.37-.27.3-1.05 1.02-1.05 2.5s1.07 2.9 1.22 3.1c.15.2 2.11 3.22 5.11 4.52.71.31 1.27.49 1.71.63.72.23 1.37.2 1.89.12.58-.09 1.76-.72 2.01-1.41.25-.7.25-1.3.17-1.42-.07-.12-.27-.2-.57-.35Z"/></svg>
+          <span>WhatsApp</span>
+        </a>
+
+        <a class="link-btn" href="https://www.snapchat.com/add/axsinr?share_id=IjoGkvfzRm-kfjlOWpe9Xw&locale=ar_SA@calendar=gregorian;numbers=latn" target="_blank" rel="noopener noreferrer" aria-label="Snapchat">
+          <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12.2 2.2c2.8 0 4.6 1.8 4.6 4.7 0 .8-.1 1.6-.2 2.3.4.2.9.2 1.4.1.4-.1.8.1.9.5.1.4-.1.8-.5 1-.7.3-1.3.6-1.5 1-.2.5.4 1.6 1.6 2.5.7.5 1.3.8 1.9 1 .4.1.6.5.5.9-.1.4-.5.6-.9.6-.6 0-1.2.2-1.6.6-.4.4-.6.9-.8 1.4-.2.4-.6.7-1.1.7-.4 0-.9-.2-1.5-.4-.7-.2-1.4-.4-2.1-.4s-1.4.2-2.1.4c-.6.2-1.1.4-1.5.4-.5 0-.9-.3-1.1-.7-.2-.5-.4-1-.8-1.4-.4-.4-1-.6-1.6-.6-.4 0-.8-.2-.9-.6-.1-.4.1-.8.5-.9.6-.2 1.2-.5 1.9-1 1.2-.9 1.8-2 1.6-2.5-.2-.4-.8-.7-1.5-1-.4-.2-.6-.6-.5-1 .1-.4.5-.6.9-.5.5.1 1 .1 1.4-.1-.1-.7-.2-1.5-.2-2.3 0-2.9 1.8-4.7 4.6-4.7Z"/></svg>
+          <span>Snapchat</span>
+        </a>
+
+        <a class="link-btn" href="https://www.facebook.com/share/1AJoNf353s/?mibextid=wwXIfr" target="_blank" rel="noopener noreferrer" aria-label="Facebook">
+          <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M13.5 22v-8.2h2.75l.41-3.2H13.5V8.56c0-.93.26-1.56 1.59-1.56h1.7V4.14A22.7 22.7 0 0 0 14.31 4c-2.45 0-4.13 1.5-4.13 4.25v2.35H7.4v3.2h2.78V22h3.32Z"/></svg>
+          <span>Facebook</span>
+        </a>
+
+        <a class="link-btn" href="https://www.tiktok.com/@laxsinr?_r=1&_t=ZS-9CPmZ6L61au" target="_blank" rel="noopener noreferrer" aria-label="TikTok">
+          <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M19.59 6.69a4.83 4.83 0 0 1-3.77-4.25V2h-3.45v13.67a2.89 2.89 0 0 1-5.2 1.74 2.89 2.89 0 0 1 2.31-4.64c.29 0 .58.04.86.13V9.4a6.33 6.33 0 0 0-.86-.06A6.34 6.34 0 0 0 3 15.68 6.34 6.34 0 0 0 9.34 22a6.34 6.34 0 0 0 6.34-6.32V8.76a8.26 8.26 0 0 0 4.84 1.55V6.87a4.85 4.85 0 0 1-.93-.18Z"/></svg>
+          <span>TikTok</span>
+        </a>
+
+        <a class="link-btn" href="https://t.me/axsnir" target="_blank" rel="noopener noreferrer" aria-label="Telegram">
+          <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M21.94 4.66a1.1 1.1 0 0 0-1.18-.18L2.76 11.55a1.1 1.1 0 0 0 .06 2.08l4.3 1.38 1.66 5.26a1.1 1.1 0 0 0 1.88.43l2.63-2.76 4.53 3.33a1.1 1.1 0 0 0 1.73-.67L22.4 5.83a1.1 1.1 0 0 0-.46-1.17ZM9.45 14.45l8.78-7.45-6.98 8.85-.26 3.16-1.54-4.56Z"/></svg>
+          <span>Telegram</span>
+        </a>
       </div>
     </section>
 
